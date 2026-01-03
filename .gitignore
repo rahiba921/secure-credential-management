@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+credentials.enc
+salt.key
+credential_audit.json
+.env
